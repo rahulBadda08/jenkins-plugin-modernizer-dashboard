@@ -2,7 +2,7 @@
   "sourceRepository": "jenkins-infra/metadata-plugin-modernizer",
   "sourceTreeSha": "f120e52d243b37d36e49d36fe43ccf25c6e57b61",
   "datasetSha256": "5a0278a46bcaba69291bb956a550e6e4447c45d3ba5962e1192a4f8bec6cedf7",
-  "generatedAt": "2026-12-05T06:25:33.848Z",
+  "generatedAt": "2026-12-06T06:11:23.683Z",
   "discoveredCount": 431,
   "successfulCount": 431,
   "failedCount": 0,
