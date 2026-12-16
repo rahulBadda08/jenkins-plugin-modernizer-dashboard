@@ -1698,6 +1698,29 @@
     "pluginRepository": "https://github.com/jenkinsci/artifactory-artifact-manager-plugin.git",
     "migrations": [
       {
+        "pluginVersion": "333.v2d4063b_35b_8d",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/artifactory-artifact-manager-plugin/pull/200",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T07-26-52.json",
+        "path": "metadata-plugin-modernizer/artifactory-artifact-manager/modernization-metadata",
+        "timestamp": "2026-12-04T07-26-52"
+      },
+      {
         "pluginVersion": "320.v6d1b_a_84b_16db_",
         "jenkinsBaseline": "2.528",
         "targetBaseline": "2.528",
@@ -3661,6 +3684,29 @@
         "targetBaseline": "2.528",
         "effectiveBaseline": "2.528",
         "jenkinsVersion": "2.528.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "fail",
+        "pullRequestUrl": "",
+        "pullRequestStatus": "",
+        "dryRun": false,
+        "additions": 0,
+        "deletions": 0,
+        "changedFiles": 0,
+        "key": "2026-12-04T07-28-43.json",
+        "path": "metadata-plugin-modernizer/bitbucket-kubernetes-credentials/modernization-metadata",
+        "timestamp": "2026-12-04T07-28-43"
+      },
+      {
+        "pluginVersion": "662.v96d8b_a_90e07e",
+        "jenkinsBaseline": "2.528",
+        "targetBaseline": "2.528",
+        "effectiveBaseline": "2.528",
+        "jenkinsVersion": "2.528.3",
         "migrationName": "Remove Release Drafter if CD is enabled",
         "migrationDescription": "Remove Release Drafter if CD is enabled. See https://www.jenkins.io/doc/developer/publishing/releasing-cd/#configure-release-drafter.",
         "tags": [
@@ -5086,6 +5132,29 @@
     "pluginName": "build-history-metrics-plugin",
     "pluginRepository": "https://github.com/jenkinsci/build-history-metrics-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "217.vf34ff6a_b_41ca_",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/build-history-metrics-plugin/pull/123",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T07-30-58.json",
+        "path": "metadata-plugin-modernizer/build-history-metrics-plugin/modernization-metadata",
+        "timestamp": "2026-12-04T07-30-58"
+      },
       {
         "pluginVersion": "217.vf34ff6a_b_41ca_",
         "jenkinsBaseline": "2.528",
@@ -8934,6 +9003,29 @@
     "migrations": [
       {
         "pluginVersion": "234.v43c3ef3878b_c",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/coverage-badges-extension-plugin/pull/151",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T07-33-29.json",
+        "path": "metadata-plugin-modernizer/coverage-badges-extension/modernization-metadata",
+        "timestamp": "2026-12-04T07-33-29"
+      },
+      {
+        "pluginVersion": "234.v43c3ef3878b_c",
         "jenkinsBaseline": "2.528",
         "targetBaseline": "2.528",
         "effectiveBaseline": "2.528",
@@ -10182,6 +10274,29 @@
     "pluginName": "database-mariadb",
     "pluginRepository": "https://github.com/jenkinsci/database-mariadb-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "182.v8f1d21b_7c825",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.541",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "fail",
+        "pullRequestUrl": "",
+        "pullRequestStatus": "",
+        "dryRun": false,
+        "additions": 0,
+        "deletions": 0,
+        "changedFiles": 0,
+        "key": "2026-12-04T07-41-25.json",
+        "path": "metadata-plugin-modernizer/database-mariadb/modernization-metadata",
+        "timestamp": "2026-12-04T07-41-25"
+      },
       {
         "pluginVersion": "182.v8f1d21b_7c825",
         "jenkinsBaseline": "2.528",
@@ -12970,6 +13085,29 @@
     "migrations": [
       {
         "pluginVersion": "19.v40532946d413",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/exclusive-labels-plugin/pull/42",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T07-43-28.json",
+        "path": "metadata-plugin-modernizer/exclusive-label-plugin/modernization-metadata",
+        "timestamp": "2026-12-04T07-43-28"
+      },
+      {
+        "pluginVersion": "19.v40532946d413",
         "jenkinsBaseline": "2.528",
         "targetBaseline": "2.528",
         "effectiveBaseline": "2.528",
@@ -13328,6 +13466,29 @@
     "pluginName": "extended-read-permission",
     "pluginRepository": "https://github.com/jenkinsci/extended-read-permission-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "92.v1b_f0c20b_75db_",
+        "jenkinsBaseline": "",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/extended-read-permission-plugin/pull/70",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 1,
+        "deletions": 1,
+        "changedFiles": 1,
+        "key": "2026-12-04T07-50-11.json",
+        "path": "metadata-plugin-modernizer/extended-read-permission/modernization-metadata",
+        "timestamp": "2026-12-04T07-50-11"
+      },
       {
         "pluginVersion": "68.vd270568a_7520",
         "jenkinsBaseline": "",
@@ -13753,6 +13914,29 @@
     "pluginName": "extension-filter",
     "pluginRepository": "https://github.com/jenkinsci/extension-filter-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "268.v953673b_16e81",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/extension-filter-plugin/pull/185",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T07-45-49.json",
+        "path": "metadata-plugin-modernizer/extension-filter/modernization-metadata",
+        "timestamp": "2026-12-04T07-45-49"
+      },
       {
         "pluginVersion": "268.v953673b_16e81",
         "jenkinsBaseline": "2.528",
@@ -14256,6 +14440,29 @@
     "pluginName": "extra-tool-installers",
     "pluginRepository": "https://github.com/jenkinsci/extra-tool-installers-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "234.v67a_eca_496b_8b_",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/extra-tool-installers-plugin/pull/216",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T07-48-17.json",
+        "path": "metadata-plugin-modernizer/extra-tool-installers/modernization-metadata",
+        "timestamp": "2026-12-04T07-48-17"
+      },
       {
         "pluginVersion": "234.v67a_eca_496b_8b_",
         "jenkinsBaseline": "2.528",
@@ -15160,6 +15367,29 @@
     "pluginName": "file-operations",
     "pluginRepository": "https://github.com/jenkinsci/file-operations-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "439.vdc9d3b_d74b_d9",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/file-operations-plugin/pull/229",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T07-53-47.json",
+        "path": "metadata-plugin-modernizer/file-operations/modernization-metadata",
+        "timestamp": "2026-12-04T07-53-47"
+      },
       {
         "pluginVersion": "439.vdc9d3b_d74b_d9",
         "jenkinsBaseline": "2.528",
@@ -16128,6 +16358,29 @@
     "pluginName": "flyway-runner",
     "pluginRepository": "https://github.com/jenkinsci/flyway-runner-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "282.v7e837c0b_ff13",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.541",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "fail",
+        "pullRequestUrl": "",
+        "pullRequestStatus": "",
+        "dryRun": false,
+        "additions": 0,
+        "deletions": 0,
+        "changedFiles": 0,
+        "key": "2026-12-04T07-55-50.json",
+        "path": "metadata-plugin-modernizer/flyway-runner/modernization-metadata",
+        "timestamp": "2026-12-04T07-55-50"
+      },
       {
         "pluginVersion": "282.v7e837c0b_ff13",
         "jenkinsBaseline": "2.528",
@@ -17105,6 +17358,29 @@
     "pluginRepository": "https://github.com/jenkinsci/git-version-monitor-plugin.git",
     "migrations": [
       {
+        "pluginVersion": "80.v6b_812b_a_8a_4d4",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/git-version-monitor-plugin/pull/66",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-00-55.json",
+        "path": "metadata-plugin-modernizer/git-version-monitor/modernization-metadata",
+        "timestamp": "2026-12-04T08-00-55"
+      },
+      {
         "pluginVersion": "41.v0cfdf922b_b_0c",
         "jenkinsBaseline": "2.528",
         "targetBaseline": "2.528",
@@ -17848,6 +18124,29 @@
     "pluginName": "gitlab-kubernetes-credentials",
     "pluginRepository": "https://github.com/jenkinsci/gitlab-kubernetes-credentials-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "538.v99cc6503c421",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/gitlab-kubernetes-credentials-plugin/pull/326",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T07-58-22.json",
+        "path": "metadata-plugin-modernizer/gitlab-kubernetes-credentials/modernization-metadata",
+        "timestamp": "2026-12-04T07-58-22"
+      },
       {
         "pluginVersion": "538.v99cc6503c421",
         "jenkinsBaseline": "2.528",
@@ -19134,6 +19433,29 @@
     "pluginName": "hidden-parameter",
     "pluginRepository": "https://github.com/jenkinsci/hidden-parameter-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "562.v8994966553fc",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/hidden-parameter-plugin/pull/285",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-03-38.json",
+        "path": "metadata-plugin-modernizer/hidden-parameter/modernization-metadata",
+        "timestamp": "2026-12-04T08-03-38"
+      },
       {
         "pluginVersion": "546.vdeec4ce8b_26f",
         "jenkinsBaseline": "2.528",
@@ -21404,6 +21726,53 @@
     "pluginRepository": "https://github.com/jenkinsci/jcaptcha-plugin.git",
     "migrations": [
       {
+        "pluginVersion": "124.v3c115a_d0d494",
+        "jenkinsBaseline": "2.568",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.568",
+        "jenkinsVersion": "2.568.3",
+        "migrationName": "Migrate to JUnit 5",
+        "migrationDescription": "Migrate tests to JUnit5.",
+        "tags": [
+          "testing",
+          "migration"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.MigrateToJUnit5",
+        "migrationStatus": "fail",
+        "pullRequestUrl": "",
+        "pullRequestStatus": "",
+        "dryRun": false,
+        "additions": 0,
+        "deletions": 0,
+        "changedFiles": 0,
+        "key": "2026-12-06T17-29-08.json",
+        "path": "metadata-plugin-modernizer/jcaptcha-plugin/modernization-metadata",
+        "timestamp": "2026-12-06T17-29-08"
+      },
+      {
+        "pluginVersion": "108.v49e0795497c2",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/jcaptcha-plugin/pull/78",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-05-30.json",
+        "path": "metadata-plugin-modernizer/jcaptcha-plugin/modernization-metadata",
+        "timestamp": "2026-12-04T08-05-30"
+      },
+      {
         "pluginVersion": "108.v49e0795497c2",
         "jenkinsBaseline": "2.528",
         "targetBaseline": "2.528",
@@ -22676,6 +23045,29 @@
     "pluginRepository": "https://github.com/jenkinsci/jobcacher-plugin.git",
     "migrations": [
       {
+        "pluginVersion": "847.v4db_09c58b_7b_3",
+        "jenkinsBaseline": "2.528",
+        "targetBaseline": "2.528",
+        "effectiveBaseline": "2.528",
+        "jenkinsVersion": "2.528.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "fail",
+        "pullRequestUrl": "",
+        "pullRequestStatus": "",
+        "dryRun": false,
+        "additions": 0,
+        "deletions": 0,
+        "changedFiles": 0,
+        "key": "2026-12-04T08-10-16.json",
+        "path": "metadata-plugin-modernizer/jobcacher/modernization-metadata",
+        "timestamp": "2026-12-04T08-10-16"
+      },
+      {
         "pluginVersion": "842.v74b_a_026267b_6",
         "jenkinsBaseline": "2.528",
         "targetBaseline": "2.528",
@@ -23069,6 +23461,29 @@
     "pluginName": "jobcacher-artifactory-storage",
     "pluginRepository": "https://github.com/jenkinsci/jobcacher-artifactory-storage-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "250.v0d119ef70b_87",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/jobcacher-artifactory-storage-plugin/pull/148",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-15-52.json",
+        "path": "metadata-plugin-modernizer/jobcacher-artifactory-storage/modernization-metadata",
+        "timestamp": "2026-12-04T08-15-52"
+      },
       {
         "pluginVersion": "250.v0d119ef70b_87",
         "jenkinsBaseline": "2.528",
@@ -23525,6 +23940,29 @@
     "pluginName": "jobcacher-oras-storage",
     "pluginRepository": "https://github.com/jenkinsci/jobcacher-oras-storage-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "207.v1b_d44ddb_fa_8b_",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/jobcacher-oras-storage-plugin/pull/133",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-19-15.json",
+        "path": "metadata-plugin-modernizer/jobcacher-oras-storage/modernization-metadata",
+        "timestamp": "2026-12-04T08-19-15"
+      },
       {
         "pluginVersion": "144.vb_727c9b_7d229",
         "jenkinsBaseline": "2.528",
@@ -26589,6 +27027,29 @@
       {
         "pluginVersion": "641.v84f22d75fd8b_",
         "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/locale-plugin/pull/390",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-24-26.json",
+        "path": "metadata-plugin-modernizer/locale/modernization-metadata",
+        "timestamp": "2026-12-04T08-24-26"
+      },
+      {
+        "pluginVersion": "641.v84f22d75fd8b_",
+        "jenkinsBaseline": "2.541",
         "targetBaseline": "2.541",
         "effectiveBaseline": "2.541",
         "jenkinsVersion": "2.541.3",
@@ -27096,6 +27557,29 @@
     "pluginName": "login-theme",
     "pluginRepository": "https://github.com/jenkinsci/login-theme-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "339.v8f0b_a_5695303",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.574",
+        "jenkinsVersion": "2.574",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/login-theme-plugin/pull/197",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 3,
+        "deletions": 3,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-26-48.json",
+        "path": "metadata-plugin-modernizer/login-theme/modernization-metadata",
+        "timestamp": "2026-12-04T08-26-48"
+      },
       {
         "pluginVersion": "325.v94b_7548124cb_",
         "jenkinsBaseline": "2.541",
@@ -27770,6 +28254,30 @@
     "pluginName": "mariadb-api",
     "pluginRepository": "https://github.com/jenkinsci/mariadb-api-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "4.0.0-212.v0c55d89d2c44",
+        "jenkinsBaseline": "2.492",
+        "targetBaseline": "2.492",
+        "effectiveBaseline": "2.492",
+        "jenkinsVersion": "2.492.3",
+        "migrationName": "Migrate to JUnit 5",
+        "migrationDescription": "Migrate tests to JUnit5.",
+        "tags": [
+          "testing",
+          "migration"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.MigrateToJUnit5",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/mariadb-api-plugin/pull/116",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 1,
+        "deletions": 0,
+        "changedFiles": 1,
+        "key": "2026-12-06T17-30-50.json",
+        "path": "metadata-plugin-modernizer/mariadb-api/modernization-metadata",
+        "timestamp": "2026-12-06T17-30-50"
+      },
       {
         "pluginVersion": "3.5.8-192.v334b_a_162947e",
         "jenkinsBaseline": "2.492",
@@ -28799,6 +29307,30 @@
     "pluginRepository": "https://github.com/jenkinsci/mysql-api-plugin.git",
     "migrations": [
       {
+        "pluginVersion": "9.7.0-93.v116e5451fd05",
+        "jenkinsBaseline": "",
+        "targetBaseline": "2.479",
+        "effectiveBaseline": "2.479",
+        "jenkinsVersion": "2.479.3",
+        "migrationName": "Migrate to JUnit 5",
+        "migrationDescription": "Migrate tests to JUnit5.",
+        "tags": [
+          "testing",
+          "migration"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.MigrateToJUnit5",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/mysql-api-plugin/pull/58",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 1,
+        "deletions": 0,
+        "changedFiles": 1,
+        "key": "2026-12-06T17-32-51.json",
+        "path": "metadata-plugin-modernizer/mysql-api/modernization-metadata",
+        "timestamp": "2026-12-06T17-32-51"
+      },
+      {
         "pluginVersion": "9.6.0-83.v04c82b_70c653",
         "jenkinsBaseline": "",
         "targetBaseline": "2.479",
@@ -28886,6 +29418,29 @@
     "pluginName": "next-executions",
     "pluginRepository": "https://github.com/jenkinsci/next-executions-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "517.vc2c2ca_1b_c808",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/next-executions-plugin/pull/245",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-29-40.json",
+        "path": "metadata-plugin-modernizer/next-executions/modernization-metadata",
+        "timestamp": "2026-12-04T08-29-40"
+      },
       {
         "pluginVersion": "517.vc2c2ca_1b_c808",
         "jenkinsBaseline": "2.541",
@@ -29502,6 +30057,29 @@
     "pluginName": "nunit",
     "pluginRepository": "https://github.com/jenkinsci/nunit-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "648.vdc8c6431f464",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/nunit-plugin/pull/206",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-33-16.json",
+        "path": "metadata-plugin-modernizer/nunit/modernization-metadata",
+        "timestamp": "2026-12-04T08-33-16"
+      },
       {
         "pluginVersion": "648.vdc8c6431f464",
         "jenkinsBaseline": "2.541",
@@ -30259,6 +30837,29 @@
       {
         "pluginVersion": "324.v23475795707d",
         "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/openshift-k8s-credentials-plugin/pull/347",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-35-32.json",
+        "path": "metadata-plugin-modernizer/openshift-k8s-credentials/modernization-metadata",
+        "timestamp": "2026-12-04T08-35-32"
+      },
+      {
+        "pluginVersion": "324.v23475795707d",
+        "jenkinsBaseline": "2.541",
         "targetBaseline": "2.541",
         "effectiveBaseline": "2.541",
         "jenkinsVersion": "2.541.3",
@@ -30905,6 +31506,35 @@
     ]
   },
   {
+    "pluginName": "oras-artifact-manager",
+    "pluginRepository": "https://github.com/jenkinsci/oras-artifact-manager-plugin.git",
+    "migrations": [
+      {
+        "pluginVersion": "15.vf6b_b_89da_9103",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/oras-artifact-manager-plugin/pull/15",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-13-29.json",
+        "path": "metadata-plugin-modernizer/oras-artifact-manager/modernization-metadata",
+        "timestamp": "2026-12-04T08-13-29"
+      }
+    ]
+  },
+  {
     "pluginName": "oras-java-api",
     "pluginRepository": "https://github.com/jenkinsci/oras-java-api-plugin.git",
     "migrations": [
@@ -31097,6 +31727,29 @@
     "pluginName": "oras-parameters",
     "pluginRepository": "https://github.com/jenkinsci/oras-parameters-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "50.v2e55a_84cdd0d",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/oras-parameters-plugin/pull/40",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-21-55.json",
+        "path": "metadata-plugin-modernizer/oras-parameters/modernization-metadata",
+        "timestamp": "2026-12-04T08-21-55"
+      },
       {
         "pluginVersion": "27.ve7df57fb_154d",
         "jenkinsBaseline": "2.541",
@@ -31346,6 +31999,35 @@
         "defaultBranch": "main",
         "defaultBranchLatestCommitSha": "76aa13f380aca23fcfd1deefc049baea1a1b4474",
         "timestamp": "2026-03-15T16-13-28"
+      }
+    ]
+  },
+  {
+    "pluginName": "oras-scm",
+    "pluginRepository": "https://github.com/jenkinsci/oras-scm-plugin.git",
+    "migrations": [
+      {
+        "pluginVersion": "17.v0db_5d4998a_1d",
+        "jenkinsBaseline": "2.555",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.555",
+        "jenkinsVersion": "2.555.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/oras-scm-plugin/pull/18",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-03T16-45-57.json",
+        "path": "metadata-plugin-modernizer/oras-scm/modernization-metadata",
+        "timestamp": "2026-12-03T16-45-57"
       }
     ]
   },
@@ -31754,6 +32436,29 @@
     "pluginName": "parameter-separator",
     "pluginRepository": "https://github.com/jenkinsci/parameter-separator-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "334.v1fc0e534c71d",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/parameter-separator-plugin/pull/183",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-38-34.json",
+        "path": "metadata-plugin-modernizer/parameter-separator/modernization-metadata",
+        "timestamp": "2026-12-04T08-38-34"
+      },
       {
         "pluginVersion": "334.v1fc0e534c71d",
         "jenkinsBaseline": "2.541",
@@ -32809,6 +33514,29 @@
       {
         "pluginVersion": "201.v59370c7cf0ec",
         "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/pipeline-cps-http-plugin/pull/105",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-41-15.json",
+        "path": "metadata-plugin-modernizer/pipeline-cps-http/modernization-metadata",
+        "timestamp": "2026-12-04T08-41-15"
+      },
+      {
+        "pluginVersion": "201.v59370c7cf0ec",
+        "jenkinsBaseline": "2.541",
         "targetBaseline": "2.541",
         "effectiveBaseline": "2.541",
         "jenkinsVersion": "2.541.3",
@@ -33254,6 +33982,29 @@
     "pluginName": "pipeline-cps-oras",
     "pluginRepository": "https://github.com/jenkinsci/pipeline-cps-oras-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "108.vf48534f65885",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/pipeline-cps-oras-plugin/pull/83",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-48-55.json",
+        "path": "metadata-plugin-modernizer/pipeline-cps-oras/modernization-metadata",
+        "timestamp": "2026-12-04T08-48-55"
+      },
       {
         "pluginVersion": "88.v0d7eff910a_13",
         "jenkinsBaseline": "2.541",
@@ -33912,6 +34663,29 @@
     "pluginRepository": "https://github.com/jenkinsci/pipeline-lib-oras-plugin.git",
     "migrations": [
       {
+        "pluginVersion": "105.v0413172a_ec91",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/pipeline-lib-oras-plugin/pull/81",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-46-39.json",
+        "path": "metadata-plugin-modernizer/pipeline-lib-oras/modernization-metadata",
+        "timestamp": "2026-12-04T08-46-39"
+      },
+      {
         "pluginVersion": "90.vecb_55543088a_",
         "jenkinsBaseline": "2.541",
         "targetBaseline": "2.541",
@@ -34424,6 +35198,29 @@
     "pluginName": "pipeline-npm",
     "pluginRepository": "https://github.com/jenkinsci/pipeline-npm-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "515.v5de7b_e10cf39",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/pipeline-npm-plugin/pull/285",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-43-36.json",
+        "path": "metadata-plugin-modernizer/pipeline-npm/modernization-metadata",
+        "timestamp": "2026-12-04T08-43-36"
+      },
       {
         "pluginVersion": "503.vf29ef1b_913ce",
         "jenkinsBaseline": "2.541",
@@ -35114,6 +35911,29 @@
     "pluginName": "postgresql-fingerprint-storage",
     "pluginRepository": "https://github.com/jenkinsci/postgresql-fingerprint-storage-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "426.vf9f89a_59cc26",
+        "jenkinsBaseline": "2.504",
+        "targetBaseline": "2.504",
+        "effectiveBaseline": "2.504",
+        "jenkinsVersion": "2.504.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "fail",
+        "pullRequestUrl": "",
+        "pullRequestStatus": "",
+        "dryRun": false,
+        "additions": 0,
+        "deletions": 0,
+        "changedFiles": 0,
+        "key": "2026-12-04T08-50-52.json",
+        "path": "metadata-plugin-modernizer/postgresql-fingerprint-storage/modernization-metadata",
+        "timestamp": "2026-12-04T08-50-52"
+      },
       {
         "pluginVersion": "426.vf9f89a_59cc26",
         "jenkinsBaseline": "2.504",
@@ -36629,6 +37449,29 @@
       {
         "pluginVersion": "62.v260cb_8db_5b_fa_",
         "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/s3-jobcacher-storage-plugin/pull/91",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-54-14.json",
+        "path": "metadata-plugin-modernizer/s3-jobcacher-storage/modernization-metadata",
+        "timestamp": "2026-12-04T08-54-14"
+      },
+      {
+        "pluginVersion": "62.v260cb_8db_5b_fa_",
+        "jenkinsBaseline": "2.541",
         "targetBaseline": "2.541",
         "effectiveBaseline": "2.541",
         "jenkinsVersion": "2.541.3",
@@ -37233,6 +38076,29 @@
     "pluginName": "scm-filter-branch-pr",
     "pluginRepository": "https://github.com/jenkinsci/scm-filter-branch-pr-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "264.v39ce4f34d572",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/scm-filter-branch-pr-plugin/pull/155",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-56-03.json",
+        "path": "metadata-plugin-modernizer/scm-filter-branch-pr/modernization-metadata",
+        "timestamp": "2026-12-04T08-56-03"
+      },
       {
         "pluginVersion": "264.v39ce4f34d572",
         "jenkinsBaseline": "2.541",
@@ -37942,6 +38808,53 @@
     "pluginRepository": "https://github.com/jenkinsci/simple-priority-sorter-plugin.git",
     "migrations": [
       {
+        "pluginVersion": "66.vb_e5cdf30fe12",
+        "jenkinsBaseline": "2.568",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.568",
+        "jenkinsVersion": "2.568.3",
+        "migrationName": "Migrate to JUnit 5",
+        "migrationDescription": "Migrate tests to JUnit5.",
+        "tags": [
+          "testing",
+          "migration"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.MigrateToJUnit5",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/simple-priority-sorter-plugin/pull/54",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 1,
+        "deletions": 1,
+        "changedFiles": 1,
+        "key": "2026-12-06T09-47-08.json",
+        "path": "metadata-plugin-modernizer/simple-priority-sorter/modernization-metadata",
+        "timestamp": "2026-12-06T09-47-08"
+      },
+      {
+        "pluginVersion": "47.v920b_a_09b_0e77",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/simple-priority-sorter-plugin/pull/53",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T09-00-33.json",
+        "path": "metadata-plugin-modernizer/simple-priority-sorter/modernization-metadata",
+        "timestamp": "2026-12-04T09-00-33"
+      },
+      {
         "pluginVersion": "47.v920b_a_09b_0e77",
         "jenkinsBaseline": "2.541",
         "targetBaseline": "2.541",
@@ -38420,6 +39333,29 @@
     "pluginName": "skip-notifications-trait",
     "pluginRepository": "https://github.com/jenkinsci/skip-notifications-trait-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "625.vb_f5e11e9b_158",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/skip-notifications-trait-plugin/pull/337",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T08-58-26.json",
+        "path": "metadata-plugin-modernizer/skip-notifications-trait/modernization-metadata",
+        "timestamp": "2026-12-04T08-58-26"
+      },
       {
         "pluginVersion": "625.vb_f5e11e9b_158",
         "jenkinsBaseline": "2.541",
@@ -41320,6 +42256,29 @@
     "pluginName": "webhook-secret-credentials-provider",
     "pluginRepository": "https://github.com/jenkinsci/webhook-secret-credentials-provider-plugin.git",
     "migrations": [
+      {
+        "pluginVersion": "32.v09c9b_522f0a_8",
+        "jenkinsBaseline": "2.541",
+        "targetBaseline": "2.568",
+        "effectiveBaseline": "2.541",
+        "jenkinsVersion": "2.541.3",
+        "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+        "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+        "tags": [
+          "developer"
+        ],
+        "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+        "migrationStatus": "success",
+        "pullRequestUrl": "https://github.com/jenkinsci/webhook-secret-credentials-provider-plugin/pull/41",
+        "pullRequestStatus": "open",
+        "dryRun": false,
+        "additions": 2,
+        "deletions": 2,
+        "changedFiles": 1,
+        "key": "2026-12-04T09-03-10.json",
+        "path": "metadata-plugin-modernizer/webhook-secret-credentials-provider/modernization-metadata",
+        "timestamp": "2026-12-04T09-03-10"
+      },
       {
         "pluginVersion": "16.v0cfa_f0215cf5",
         "jenkinsBaseline": "2.541",
